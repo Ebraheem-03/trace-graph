@@ -1,0 +1,30 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic>=2.9
+pydantic-settings>=2.6
+python-multipart>=0.0.12
+
+# LLM providers
+groq>=0.13
+openai>=1.55
+google-genai>=0.3
+
+# Retrieval
+sentence-transformers>=3.3
+psycopg[binary,pool]>=3.2
+pgvector>=0.3
+sqlalchemy>=2.0
+alembic>=1.14
+
+# Cache
+redis>=5.2
+upstash-redis>=1.2
+
+# Connectors
+httpx>=0.28
+PyGithub>=2.5
+slack-sdk>=3.33
+
+# Guardrails / observability
+sentry-sdk[fastapi]>=2.18
+structlog>=24.4
